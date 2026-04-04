@@ -266,9 +266,9 @@ const Login = () => {
             
             <TabsContent value="signin" className="space-y-4">
               {signupSuccess && (
-                <Alert className="border-green-200 bg-green-50">
-                  <CheckCircle className="h-4 w-4 text-green-600" />
-                  <AlertDescription className="text-green-800">
+                <Alert className="border-primary/20 bg-primary/5">
+                  <CheckCircle className="h-4 w-4 text-primary" />
+                  <AlertDescription className="text-primary">
                     <strong>Please verify your email!</strong><br />
                     Check your email and click the verification link, then sign in here.
                   </AlertDescription>
@@ -380,7 +380,7 @@ const Login = () => {
                         className={cn(
                           "h-14 text-base pr-12 min-h-[56px]",
                           username.length >= 3 && !usernameCheck.isChecking && 
-                          (usernameCheck.available ? "border-green-500" : "border-red-500")
+                          (usernameCheck.available ? "border-primary" : "border-red-500")
                         )}
                         required
                       />
@@ -391,7 +391,7 @@ const Login = () => {
                               <Loader2 className="w-5 h-5 animate-spin text-muted-foreground" />
                             )}
                             {!usernameCheck.isChecking && usernameCheck.available && (
-                              <CheckCircle className="w-5 h-5 text-green-500" />
+                              <CheckCircle className="w-5 h-5 text-primary" />
                             )}
                             {!usernameCheck.isChecking && !usernameCheck.available && (
                               <XCircle className="w-5 h-5 text-red-500" />
@@ -403,7 +403,7 @@ const Login = () => {
                     {username.length >= 3 && usernameCheck.message && (
                       <p className={cn(
                         "text-sm px-1 py-1",
-                        usernameCheck.available ? "text-green-600" : "text-red-600"
+                        usernameCheck.available ? "text-primary" : "text-red-600"
                       )}>
                         {usernameCheck.message}
                       </p>

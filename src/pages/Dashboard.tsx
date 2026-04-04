@@ -1271,7 +1271,7 @@ const Dashboard = () => {
                   <div className="p-3 sm:p-4 bg-muted/30 rounded-lg border border-border/50 hover:bg-muted/40 hover:shadow-md transition-all duration-300 cursor-pointer">
                     <p className="text-xs sm:text-sm text-muted-foreground mb-1">Status</p>
                     <div className="flex items-center gap-2">
-                      <div className={`w-2 h-2 rounded-full ${profile.public_profile ? 'bg-green-500' : 'bg-orange-500'}`} />
+                      <div className={`w-2 h-2 rounded-full ${profile.public_profile ? 'bg-primary' : 'bg-orange-500'}`} />
                       <p className="text-sm sm:text-base font-medium">
                         {profile.public_profile ? "Public" : "Private"}
                       </p>
@@ -1313,7 +1313,7 @@ const Dashboard = () => {
               </Card>
               <Card className="border-border/50 shadow-card hover:shadow-lg transition-shadow">
                 <CardContent className="p-3 sm:p-4 text-center">
-                  <div className="text-xl sm:text-2xl font-bold text-green-600 mb-1">
+                  <div className="text-xl sm:text-2xl font-bold text-primary mb-1">
                     {items.filter(item => item.target_url).length}
                   </div>
                   <div className="text-xs sm:text-sm text-muted-foreground">With Links</div>
@@ -1866,7 +1866,7 @@ const Dashboard = () => {
                     className={cn(
                       "h-10 sm:h-12 text-sm sm:text-base pr-8 sm:pr-10",
                       profileData.username.length >= 3 && profileData.username !== profile.username && !usernameCheck.isChecking && 
-                      (usernameCheck.available ? "border-green-500" : "border-red-500")
+                      (usernameCheck.available ? "border-primary" : "border-red-500")
                     )}
                   />
                   <div className="absolute right-2 sm:right-3 top-1/2 -translate-y-1/2">
@@ -1876,7 +1876,7 @@ const Dashboard = () => {
                           <Loader2 className="w-4 h-4 sm:w-5 sm:h-5 animate-spin text-muted-foreground" />
                         )}
                         {!usernameCheck.isChecking && usernameCheck.available && (
-                          <CheckCircle className="w-4 h-4 sm:w-5 sm:h-5 text-green-500" />
+                          <CheckCircle className="w-4 h-4 sm:w-5 sm:h-5 text-primary" />
                         )}
                         {!usernameCheck.isChecking && !usernameCheck.available && (
                           <XCircle className="w-4 h-4 sm:w-5 sm:h-5 text-red-500" />
@@ -1888,7 +1888,7 @@ const Dashboard = () => {
                 {profileData.username.length >= 3 && profileData.username !== profile.username && usernameCheck.message && cooldownInfo.canChange && (
                   <p className={cn(
                     "text-xs sm:text-sm px-1 py-1",
-                    usernameCheck.available ? "text-green-600" : "text-red-600"
+                    usernameCheck.available ? "text-primary" : "text-red-600"
                   )}>
                     {usernameCheck.message}
                   </p>

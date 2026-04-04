@@ -38,12 +38,12 @@ const handler = async (req: Request): Promise<Response> => {
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Welcome to Curately - Let's Get Started!</title>
       </head>
-      <body style="margin: 0; padding: 0; background: linear-gradient(135deg, #3B4A6A 0%, #556B8D 50%, #FF6F61 100%); font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;">
-        <div style="max-width: 600px; margin: 40px auto; background: #ffffff; border-radius: 12px; overflow: hidden; box-shadow: 0 10px 30px -10px rgba(59, 74, 106, 0.3);">
+      <body style="margin: 0; padding: 0; background: linear-gradient(135deg, #6ABE30 0%, #7ED348 50%, #FF6F61 100%); font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;">
+        <div style="max-width: 600px; margin: 40px auto; background: #ffffff; border-radius: 12px; overflow: hidden; box-shadow: 0 10px 30px -10px rgba(106, 190, 48, 0.3);">
           <!-- Hero Header -->
-          <div style="background: linear-gradient(135deg, #3B4A6A 0%, #556B8D 100%); padding: 50px 30px; text-align: center; position: relative;">
+          <div style="background: linear-gradient(135deg, #6ABE30 0%, #7ED348 100%); padding: 50px 30px; text-align: center; position: relative;">
             <div style="background: #ffffff; width: 80px; height: 80px; border-radius: 50%; margin: 0 auto 25px; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 25px rgba(0,0,0,0.15);">
-              <span style="font-size: 32px; font-weight: bold; color: #3B4A6A;">C</span>
+              <span style="font-size: 32px; font-weight: bold; color: #6ABE30;">C</span>
             </div>
             <h1 style="color: #ffffff; margin: 0; font-size: 32px; font-weight: 700; text-shadow: 0 2px 4px rgba(0,0,0,0.1);">Welcome aboard, ${name}! 🎉</h1>
             <p style="color: #E2E8F0; margin: 15px 0 0; font-size: 18px; opacity: 0.95; font-weight: 300;">Your curation adventure starts now</p>
@@ -51,43 +51,43 @@ const handler = async (req: Request): Promise<Response> => {
           
           <!-- Content -->
           <div style="padding: 50px 40px;">
-            <h2 style="color: #1A202C; margin: 0 0 25px; font-size: 24px; font-weight: 600; text-align: center;">🚀 You're all set up!</h2>
+            <h2 style="color: #1A1A1A; margin: 0 0 25px; font-size: 24px; font-weight: 600; text-align: center;">🚀 You're all set up!</h2>
             <p style="color: #4A5568; margin: 0 0 35px; font-size: 16px; line-height: 1.7; text-align: center;">
               Thank you for joining Curately! We're thrilled to have you in our community of digital curators. Here's what you can do next:
             </p>
             
             <!-- Feature Cards -->
             <div style="margin: 40px 0;">
-              <div style="background: linear-gradient(145deg, #F7F8FA, #FFFFFF); border-radius: 12px; padding: 30px; margin-bottom: 20px; border: 1px solid #E2E8F0; box-shadow: 0 2px 10px rgba(59, 74, 106, 0.05);">
+              <div style="background: linear-gradient(145deg, #F5F5F5, #FFFFFF); border-radius: 12px; padding: 30px; margin-bottom: 20px; border: 1px solid #E2E8F0; box-shadow: 0 2px 10px rgba(106, 190, 48, 0.05);">
                 <div style="display: flex; align-items: center; margin-bottom: 15px;">
                   <div style="background: linear-gradient(135deg, #FF6F61, #FF8A80); width: 40px; height: 40px; border-radius: 8px; display: flex; align-items: center; justify-content: center; margin-right: 15px;">
                     <span style="font-size: 20px;">📚</span>
                   </div>
-                  <h3 style="color: #3B4A6A; margin: 0; font-size: 18px; font-weight: 600;">Create Your First Collection</h3>
+                  <h3 style="color: #6ABE30; margin: 0; font-size: 18px; font-weight: 600;">Create Your First Collection</h3>
                 </div>
                 <p style="color: #4A5568; margin: 0; font-size: 14px; line-height: 1.5;">
                   Start curating by creating your first collection. Whether it's books, articles, movies, or anything else - organize your digital discoveries!
                 </p>
               </div>
               
-              <div style="background: linear-gradient(145deg, #F7F8FA, #FFFFFF); border-radius: 12px; padding: 30px; margin-bottom: 20px; border: 1px solid #E2E8F0; box-shadow: 0 2px 10px rgba(59, 74, 106, 0.05);">
+              <div style="background: linear-gradient(145deg, #F5F5F5, #FFFFFF); border-radius: 12px; padding: 30px; margin-bottom: 20px; border: 1px solid #E2E8F0; box-shadow: 0 2px 10px rgba(106, 190, 48, 0.05);">
                 <div style="display: flex; align-items: center; margin-bottom: 15px;">
-                  <div style="background: linear-gradient(135deg, #3B4A6A, #556B8D); width: 40px; height: 40px; border-radius: 8px; display: flex; align-items: center; justify-content: center; margin-right: 15px;">
+                  <div style="background: linear-gradient(135deg, #6ABE30, #7ED348); width: 40px; height: 40px; border-radius: 8px; display: flex; align-items: center; justify-content: center; margin-right: 15px;">
                     <span style="font-size: 20px;">🎯</span>
                   </div>
-                  <h3 style="color: #3B4A6A; margin: 0; font-size: 18px; font-weight: 600;">Share Recommendations</h3>
+                  <h3 style="color: #6ABE30; margin: 0; font-size: 18px; font-weight: 600;">Share Recommendations</h3>
                 </div>
                 <p style="color: #4A5568; margin: 0; font-size: 14px; line-height: 1.5;">
                   Share your curated recommendations with friends and discover amazing content from fellow curators in the community.
                 </p>
               </div>
               
-              <div style="background: linear-gradient(145deg, #F7F8FA, #FFFFFF); border-radius: 12px; padding: 30px; border: 1px solid #E2E8F0; box-shadow: 0 2px 10px rgba(59, 74, 106, 0.05);">
+              <div style="background: linear-gradient(145deg, #F5F5F5, #FFFFFF); border-radius: 12px; padding: 30px; border: 1px solid #E2E8F0; box-shadow: 0 2px 10px rgba(106, 190, 48, 0.05);">
                 <div style="display: flex; align-items: center; margin-bottom: 15px;">
                   <div style="background: linear-gradient(135deg, #38A169, #48BB78); width: 40px; height: 40px; border-radius: 8px; display: flex; align-items: center; justify-content: center; margin-right: 15px;">
                     <span style="font-size: 20px;">🤝</span>
                   </div>
-                  <h3 style="color: #3B4A6A; margin: 0; font-size: 18px; font-weight: 600;">Connect & Discover</h3>
+                  <h3 style="color: #6ABE30; margin: 0; font-size: 18px; font-weight: 600;">Connect & Discover</h3>
                 </div>
                 <p style="color: #4A5568; margin: 0; font-size: 14px; line-height: 1.5;">
                   Follow other curators, explore trending collections, and get personalized recommendations based on your interests.
@@ -107,13 +107,13 @@ const handler = async (req: Request): Promise<Response> => {
             </div>
             
             <!-- Community -->
-            <div style="text-align: center; padding: 30px; background: #F7F8FA; border-radius: 12px; margin-top: 40px;">
-              <h3 style="color: #3B4A6A; margin: 0 0 15px; font-size: 20px; font-weight: 600;">Join Our Community 🌟</h3>
+            <div style="text-align: center; padding: 30px; background: #F5F5F5; border-radius: 12px; margin-top: 40px;">
+              <h3 style="color: #6ABE30; margin: 0 0 15px; font-size: 20px; font-weight: 600;">Join Our Community 🌟</h3>
               <p style="color: #4A5568; margin: 0 0 20px; font-size: 16px;">
                 Connect with fellow curators and stay updated with the latest features
               </p>
               <div style="display: flex; justify-content: center; gap: 15px; flex-wrap: wrap;">
-                <span style="background: #3B4A6A; color: white; padding: 8px 16px; border-radius: 20px; font-size: 14px; font-weight: 500;">📧 Email Updates</span>
+                <span style="background: #6ABE30; color: white; padding: 8px 16px; border-radius: 20px; font-size: 14px; font-weight: 500;">📧 Email Updates</span>
                 <span style="background: #FF6F61; color: white; padding: 8px 16px; border-radius: 20px; font-size: 14px; font-weight: 500;">💬 Community</span>
                 <span style="background: #38A169; color: white; padding: 8px 16px; border-radius: 20px; font-size: 14px; font-weight: 500;">📱 Mobile App</span>
               </div>
@@ -121,7 +121,7 @@ const handler = async (req: Request): Promise<Response> => {
           </div>
           
           <!-- Footer -->
-          <div style="background: linear-gradient(135deg, #F7F8FA, #E2E8F0); padding: 40px 30px; text-align: center; border-top: 1px solid #E2E8F0;">
+          <div style="background: linear-gradient(135deg, #F5F5F5, #E2E8F0); padding: 40px 30px; text-align: center; border-top: 1px solid #E2E8F0;">
             <p style="color: #718096; font-size: 16px; margin: 0 0 10px; font-weight: 500;">
               Need help getting started? We're here for you! 💌
             </p>

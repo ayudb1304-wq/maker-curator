@@ -49,12 +49,12 @@ function buildEmail(payload: AuthHookPayload) {
           <meta name="viewport" content="width=device-width, initial-scale=1.0">
           <title>Welcome to Curately</title>
         </head>
-        <body style="margin: 0; padding: 0; background: linear-gradient(135deg, #3B4A6A 0%, #556B8D 50%, #FF6F61 100%); font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;">
-          <div style="max-width: 600px; margin: 40px auto; background: #ffffff; border-radius: 12px; overflow: hidden; box-shadow: 0 10px 30px -10px rgba(59, 74, 106, 0.3);">
+        <body style="margin: 0; padding: 0; background: linear-gradient(135deg, #6ABE30 0%, #7ED348 50%, #FF6F61 100%); font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;">
+          <div style="max-width: 600px; margin: 40px auto; background: #ffffff; border-radius: 12px; overflow: hidden; box-shadow: 0 10px 30px -10px rgba(106, 190, 48, 0.3);">
             <!-- Header -->
-            <div style="background: linear-gradient(135deg, #3B4A6A 0%, #556B8D 100%); padding: 40px 30px; text-align: center;">
+            <div style="background: linear-gradient(135deg, #6ABE30 0%, #7ED348 100%); padding: 40px 30px; text-align: center;">
               <div style="background: #ffffff; width: 60px; height: 60px; border-radius: 50%; margin: 0 auto 20px; display: flex; align-items: center; justify-content: center;">
-                <span style="font-size: 24px; font-weight: bold; color: #3B4A6A;">C</span>
+                <span style="font-size: 24px; font-weight: bold; color: #6ABE30;">C</span>
               </div>
               <h1 style="color: #ffffff; margin: 0; font-size: 28px; font-weight: 600;">Welcome to Curately! 🎉</h1>
               <p style="color: #E2E8F0; margin: 10px 0 0; font-size: 16px; opacity: 0.9;">Your digital curation journey begins here</p>
@@ -62,7 +62,7 @@ function buildEmail(payload: AuthHookPayload) {
             
             <!-- Content -->
             <div style="padding: 40px 30px;">
-              <h2 style="color: #1A202C; margin: 0 0 20px; font-size: 20px; font-weight: 600;">Thank you for joining us!</h2>
+              <h2 style="color: #1A1A1A; margin: 0 0 20px; font-size: 20px; font-weight: 600;">Thank you for joining us!</h2>
               <p style="color: #4A5568; margin: 0 0 30px; font-size: 16px; line-height: 1.6;">
                 We're excited to have you as part of the Curately community. To get started and unlock all features, please confirm your email address by clicking the button below.
               </p>
@@ -86,12 +86,12 @@ function buildEmail(payload: AuthHookPayload) {
               <!-- Backup Link -->
               <div style="margin-top: 40px; padding-top: 30px; border-top: 1px solid #E2E8F0;">
                 <p style="color: #718096; font-size: 14px; margin: 0 0 10px;">Having trouble with the button? Copy and paste this link:</p>
-                <p style="color: #3B4A6A; font-size: 14px; word-break: break-all; background: #F7F8FA; padding: 10px; border-radius: 4px;">${confirmUrl}</p>
+                <p style="color: #6ABE30; font-size: 14px; word-break: break-all; background: #F5F5F5; padding: 10px; border-radius: 4px;">${confirmUrl}</p>
               </div>
             </div>
             
             <!-- Footer -->
-            <div style="background: #F7F8FA; padding: 30px; text-align: center; border-top: 1px solid #E2E8F0;">
+            <div style="background: #F5F5F5; padding: 30px; text-align: center; border-top: 1px solid #E2E8F0;">
               <p style="color: #718096; font-size: 14px; margin: 0 0 15px;">
                 If you didn't create an account with Curately, you can safely ignore this email.
               </p>

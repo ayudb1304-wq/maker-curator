@@ -2,126 +2,130 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here.
 All colors MUST be HSL.
 */
 
 @layer base {
   :root {
-    /* The Digital Curator Palette - Light Mode */
-    --background: 220 14% 98%; /* #F7F8FA */
-    --foreground: 220 26% 14%; /* #1A202C */
+    /* The Creator Palette - Light Mode (Green/Lime Primary) */
+    --font-heading: 'Oxanium', system-ui, sans-serif;
+    --font-body: 'Geist Sans', system-ui, sans-serif;
+    --font-mono: 'Geist Mono', ui-monospace, monospace;
+
+    --background: 0 0% 100%; /* #FFFFFF */
+    --foreground: 0 0% 10%; /* #1A1A1A */
 
     --card: 0 0% 100%; /* #FFFFFF */
-    --card-foreground: 220 26% 14%; /* #1A202C */
+    --card-foreground: 0 0% 10%; /* #1A1A1A */
 
     --popover: 0 0% 100%; /* #FFFFFF */
-    --popover-foreground: 220 26% 14%; /* #1A202C */
+    --popover-foreground: 0 0% 10%; /* #1A1A1A */
 
-    /* Primary: Slate Blue - trustworthy, intelligent, modern */
-    --primary: 219 29% 33%; /* #3B4A6A */
+    /* Primary: Lime Green - energetic, growth, creator empowerment */
+    --primary: 93 60% 47%; /* #6ABE30 */
     --primary-foreground: 0 0% 100%; /* White text on primary */
-    --primary-glow: 219 29% 45%; /* Lighter shade of primary */
-    --primary-deep: 219 32% 25%; /* #2c3a57 - deeper navy */
+    --primary-glow: 93 55% 55%; /* Lighter green for gradients */
+    --primary-deep: 93 65% 35%; /* Deeper green */
 
     /* Accent: Muted Coral - energetic, friendly, engaging */
     --accent: 6 100% 69%; /* #FF6F61 */
     --accent-foreground: 0 0% 100%; /* White text on accent */
 
-    --secondary: 220 14% 96%; /* Very light grey */
-    --secondary-foreground: 220 26% 14%; /* #1A202C */
+    --secondary: 93 10% 96%; /* Very light with subtle green tint */
+    --secondary-foreground: 0 0% 10%; /* #1A1A1A */
 
-    --muted: 220 14% 96%; /* Very light grey */
-    --muted-foreground: 214 15% 52%; /* #718096 */
+    --muted: 93 10% 96%; /* Very light grey */
+    --muted-foreground: 0 0% 45%; /* #737373 */
 
     --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 214 32% 91%; /* Light border */
-    --input: 214 32% 91%; /* Light input border */
-    --ring: 219 29% 33%; /* Primary color for focus rings */
+    --border: 0 0% 90%; /* Neutral light border */
+    --input: 0 0% 90%; /* Neutral input border */
+    --ring: 93 60% 47%; /* Primary color for focus rings */
 
     /* Design system tokens */
-    --gradient-primary: linear-gradient(135deg, hsl(219 29% 33%), hsl(219 29% 45%));
-    --gradient-hero: linear-gradient(135deg, hsl(219 29% 33%) 0%, hsl(219 29% 45%) 50%, hsl(6 100% 69%) 100%);
-    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%), hsl(220 14% 98%));
-    --gradient-section-1: linear-gradient(135deg, hsl(219 29% 33%) 0%, hsl(219 29% 45%) 100%);
+    --gradient-primary: linear-gradient(135deg, hsl(93 60% 47%), hsl(93 55% 55%));
+    --gradient-hero: linear-gradient(135deg, hsl(93 65% 35%) 0%, hsl(93 60% 47%) 50%, hsl(6 100% 69%) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%), hsl(93 10% 96%));
+    --gradient-section-1: linear-gradient(135deg, hsl(93 60% 47%) 0%, hsl(93 55% 55%) 100%);
     --gradient-section-2: linear-gradient(135deg, hsl(6 100% 69%) 0%, hsl(6 100% 75%) 100%);
-    --gradient-section-3: linear-gradient(135deg, hsl(219 32% 25%) 0%, hsl(219 29% 33%) 100%);
-    --gradient-section-4: linear-gradient(135deg, hsl(214 15% 52%) 0%, hsl(214 15% 60%) 100%);
-    --shadow-elegant: 0 10px 30px -10px hsl(219 29% 33% / 0.3);
-    --shadow-card: 0 4px 20px -2px hsl(219 29% 33% / 0.1);
+    --gradient-section-3: linear-gradient(135deg, hsl(93 65% 35%) 0%, hsl(93 60% 47%) 100%);
+    --gradient-section-4: linear-gradient(135deg, hsl(0 0% 45%) 0%, hsl(0 0% 55%) 100%);
+    --shadow-elegant: 0 10px 30px -10px hsl(93 60% 47% / 0.3);
+    --shadow-card: 0 4px 20px -2px hsl(93 60% 47% / 0.1);
     --shadow-glow: 0 0 40px hsl(6 100% 69% / 0.3);
     --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 
-    --radius: 0.75rem;
+    --radius: 1rem;
 
     /* Sidebar tokens */
-    --sidebar-background: 220 14% 98%;
-    --sidebar-foreground: 220 26% 14%;
-    --sidebar-primary: 219 29% 33%;
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 0 0% 10%;
+    --sidebar-primary: 93 60% 47%;
     --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 220 14% 96%;
-    --sidebar-accent-foreground: 220 26% 14%;
-    --sidebar-border: 214 32% 91%;
-    --sidebar-ring: 219 29% 33%;
+    --sidebar-accent: 93 10% 96%;
+    --sidebar-accent-foreground: 0 0% 10%;
+    --sidebar-border: 0 0% 90%;
+    --sidebar-ring: 93 60% 47%;
   }
 
   .dark {
-    /* The Digital Curator Palette - Dark Mode */
-    --background: 220 26% 11%; /* #131823 */
-    --foreground: 214 32% 91%; /* #E2E8F0 */
+    /* The Creator Palette - Dark Mode */
+    --background: 0 0% 7%; /* #121212 OLED-friendly */
+    --foreground: 0 0% 95%; /* #F2F2F2 */
 
-    --card: 220 26% 14%; /* #1A202C */
-    --card-foreground: 214 32% 91%; /* #E2E8F0 */
+    --card: 0 0% 11%; /* #1C1C1C */
+    --card-foreground: 0 0% 95%; /* #F2F2F2 */
 
-    --popover: 220 26% 14%; /* #1A202C */
-    --popover-foreground: 214 32% 91%; /* #E2E8F0 */
+    --popover: 0 0% 11%; /* #1C1C1C */
+    --popover-foreground: 0 0% 95%; /* #F2F2F2 */
 
-    /* Primary remains same but adjusted for dark mode */
-    --primary: 219 29% 45%; /* Lighter shade for better contrast */
+    /* Primary remains green but brighter for dark mode contrast */
+    --primary: 93 55% 55%; /* Brighter green for contrast */
     --primary-foreground: 0 0% 100%;
-    --primary-glow: 219 29% 55%;
-    --primary-deep: 219 32% 25%;
+    --primary-glow: 93 50% 65%;
+    --primary-deep: 93 65% 35%;
 
-    /* Accent: Coral - slightly adjusted for dark mode */
+    /* Accent: Coral - unchanged for dark mode */
     --accent: 6 100% 69%; /* #FF6F61 */
     --accent-foreground: 0 0% 100%;
 
-    --secondary: 220 26% 17%;
-    --secondary-foreground: 214 32% 91%;
+    --secondary: 0 0% 14%;
+    --secondary-foreground: 0 0% 95%;
 
-    --muted: 220 26% 17%;
-    --muted-foreground: 215 20% 65%; /* #A0AEC0 */
+    --muted: 0 0% 14%;
+    --muted-foreground: 0 0% 65%; /* #A6A6A6 */
 
     --destructive: 0 63% 31%;
-    --destructive-foreground: 214 32% 91%;
+    --destructive-foreground: 0 0% 95%;
 
-    --border: 220 26% 17%;
-    --input: 220 26% 17%;
-    --ring: 219 29% 45%;
+    --border: 0 0% 17%;
+    --input: 0 0% 17%;
+    --ring: 93 55% 55%;
 
     /* Dark mode gradients */
-    --gradient-primary: linear-gradient(135deg, hsl(219 29% 45%), hsl(219 29% 55%));
-    --gradient-hero: linear-gradient(135deg, hsl(219 32% 25%) 0%, hsl(219 29% 45%) 50%, hsl(6 100% 69%) 100%);
-    --gradient-card: linear-gradient(145deg, hsl(220 26% 14%), hsl(220 26% 17%));
-    --gradient-section-1: linear-gradient(135deg, hsl(219 29% 33%) 0%, hsl(219 29% 45%) 100%);
+    --gradient-primary: linear-gradient(135deg, hsl(93 55% 55%), hsl(93 50% 65%));
+    --gradient-hero: linear-gradient(135deg, hsl(93 65% 35%) 0%, hsl(93 55% 55%) 50%, hsl(6 100% 69%) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 11%), hsl(0 0% 14%));
+    --gradient-section-1: linear-gradient(135deg, hsl(93 60% 47%) 0%, hsl(93 55% 55%) 100%);
     --gradient-section-2: linear-gradient(135deg, hsl(6 100% 65%) 0%, hsl(6 100% 75%) 100%);
-    --gradient-section-3: linear-gradient(135deg, hsl(219 32% 20%) 0%, hsl(219 32% 30%) 100%);
-    --gradient-section-4: linear-gradient(135deg, hsl(214 15% 45%) 0%, hsl(214 15% 55%) 100%);
-    --shadow-elegant: 0 10px 30px -10px hsl(219 29% 33% / 0.4);
-    --shadow-card: 0 4px 20px -2px hsl(219 29% 33% / 0.2);
+    --gradient-section-3: linear-gradient(135deg, hsl(93 65% 30%) 0%, hsl(93 65% 40%) 100%);
+    --gradient-section-4: linear-gradient(135deg, hsl(0 0% 40%) 0%, hsl(0 0% 50%) 100%);
+    --shadow-elegant: 0 10px 30px -10px hsl(93 55% 55% / 0.4);
+    --shadow-card: 0 4px 20px -2px hsl(93 55% 55% / 0.2);
     --shadow-glow: 0 0 40px hsl(6 100% 69% / 0.4);
 
     /* Dark mode sidebar */
-    --sidebar-background: 220 26% 11%;
-    --sidebar-foreground: 214 32% 91%;
-    --sidebar-primary: 219 29% 45%;
+    --sidebar-background: 0 0% 7%;
+    --sidebar-foreground: 0 0% 95%;
+    --sidebar-primary: 93 55% 55%;
     --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 220 26% 17%;
-    --sidebar-accent-foreground: 214 32% 91%;
-    --sidebar-border: 220 26% 17%;
-    --sidebar-ring: 219 29% 45%;
+    --sidebar-accent: 0 0% 14%;
+    --sidebar-accent-foreground: 0 0% 95%;
+    --sidebar-border: 0 0% 17%;
+    --sidebar-ring: 93 55% 55%;
   }
 }
 
@@ -132,6 +136,15 @@ All colors MUST be HSL.
 
   body {
     @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
   }
 
   /* Mobile-first typography scaling */
@@ -153,7 +166,7 @@ All colors MUST be HSL.
   .preserve-emoji-colors * {
     font-variant-emoji: emoji !important;
   }
-  
+
   /* Override gradient text effects for emoji characters */
   h1 .emoji, h2 .emoji, h3 .emoji, h4 .emoji, h5 .emoji, h6 .emoji,
   .bg-gradient-primary.bg-clip-text .emoji,
@@ -182,7 +195,7 @@ All colors MUST be HSL.
     -ms-overflow-style: none;  /* IE and Edge */
     scrollbar-width: none;  /* Firefox */
   }
-  
+
   .scrollbar-hide::-webkit-scrollbar {
     display: none;
   }
@@ -202,15 +215,15 @@ All colors MUST be HSL.
   .safe-top {
     padding-top: env(safe-area-inset-top);
   }
-  
+
   .safe-bottom {
     padding-bottom: env(safe-area-inset-bottom);
   }
-  
+
   .safe-left {
     padding-left: env(safe-area-inset-left);
   }
-  
+
   .safe-right {
     padding-right: env(safe-area-inset-right);
   }
@@ -223,12 +236,12 @@ All colors MUST be HSL.
     min-height: 48px;
     min-width: 48px;
   }
-  
+
   /* Better spacing for mobile forms */
   .mobile-form-spacing > * + * {
     margin-top: 1.5rem;
   }
-  
+
   /* Enhanced button padding for mobile */
   .mobile-enhanced-button {
     padding: 0.875rem 1.5rem;

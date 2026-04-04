@@ -18,6 +18,11 @@ export default {
 			}
 		},
 		extend: {
+			fontFamily: {
+				heading: ['var(--font-heading)'],
+				body: ['var(--font-body)'],
+				mono: ['var(--font-mono)'],
+			},
 			colors: {
 				border: 'hsl(var(--border))',
 				input: 'hsl(var(--input))',
@@ -123,13 +128,24 @@ export default {
 						transform: 'scale(1)',
 						opacity: '1'
 					}
-				}
+				},
+				'mesh-move': {
+					'0%': { transform: 'translate(0, 0) scale(1)' },
+					'50%': { transform: 'translate(-20px, 15px) scale(1.05)' },
+					'100%': { transform: 'translate(10px, -10px) scale(1)' },
+				},
+				'marquee': {
+					'0%': { transform: 'translateX(0)' },
+					'100%': { transform: 'translateX(-50%)' },
+				},
 			},
 			animation: {
 				'accordion-down': 'accordion-down 0.2s ease-out',
 				'accordion-up': 'accordion-up 0.2s ease-out',
 				'fade-in': 'fade-in 0.3s ease-out',
-				'scale-in': 'scale-in 0.2s ease-out'
+				'scale-in': 'scale-in 0.2s ease-out',
+				'mesh-move': 'mesh-move 20s ease-in-out infinite alternate',
+				'marquee': 'marquee 40s linear infinite',
 			}
 		}
 	},

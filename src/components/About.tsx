@@ -1,4 +1,6 @@
 import { Globe, Heart, TrendingUp } from "lucide-react";
+import { motion } from "framer-motion";
+import AnimateOnScroll, { staggerContainer, staggerItem } from "@/components/AnimateOnScroll";
 
 const pillars = [
   {
@@ -23,22 +25,29 @@ const pillars = [
 
 const About = () => {
   return (
-    <section id="about" className="py-20 lg:py-28 bg-background">
+    <section id="about" aria-labelledby="about-heading" className="py-20 lg:py-28 bg-background">
       <div className="container mx-auto px-6 max-w-5xl">
-        <div className="text-center space-y-4 mb-14">
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground">
+        <AnimateOnScroll variant="fadeUp" className="text-center space-y-4 mb-14">
+          <h2 id="about-heading" className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground">
             What Is Curately?
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto leading-relaxed">
             Curately gives creators a single, beautiful page to share every product they recommend —
             replacing scattered links with an organized, on-brand destination that builds trust and drives revenue.
           </p>
-        </div>
+        </AnimateOnScroll>
 
-        <div className="grid md:grid-cols-3 gap-8">
+        <motion.div
+          className="grid md:grid-cols-3 gap-8"
+          variants={staggerContainer}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, amount: 0.3 }}
+        >
           {pillars.map(({ icon: Icon, title, description }) => (
-            <div
+            <motion.div
               key={title}
+              variants={staggerItem}
               className="text-center space-y-4 p-6 rounded-2xl bg-primary/5 hover:bg-primary/10 transition-colors"
             >
               <div className="inline-flex items-center justify-center w-12 h-12 rounded-xl bg-primary/10 text-primary">
@@ -46,9 +55,9 @@ const About = () => {
               </div>
               <h3 className="text-xl font-semibold text-foreground">{title}</h3>
               <p className="text-muted-foreground leading-relaxed">{description}</p>
-            </div>
+            </motion.div>
           ))}
-        </div>
+        </motion.div>
       </div>
     </section>
   );
