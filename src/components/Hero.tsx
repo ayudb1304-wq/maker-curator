@@ -60,12 +60,8 @@ const Hero = () => {
               </div>
               
               <h1 className="text-4xl sm:text-5xl lg:text-7xl font-bold bg-gradient-hero bg-clip-text text-transparent leading-tight">
-                Curately
+                Curately — Your Beautiful Recommendation Page
               </h1>
-              
-              <h2 className="text-xl sm:text-2xl lg:text-4xl font-semibold text-foreground/90">
-                Your beautiful recommendation page
-              </h2>
               
               <p className="text-base sm:text-lg lg:text-xl text-muted-foreground max-w-2xl mx-auto lg:mx-0 leading-relaxed">
                 Replace boring link-in-bio pages with stunning product recommendations. 
